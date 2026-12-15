@@ -2,6 +2,8 @@
 
 Learning log, runnable notebooks, and concise study notes documenting my transition from wet-lab/analytical chemistry into Python, cheminformatics, and machine learning for medicinal chemistry and toxicology.
 
+> **Note:** These documents represent personal study notes, code summaries, and learning exercises from scientific computing and cheminformatics tutorials rather than primary research data or validated drug-discovery pipelines.
+
 ## Tools & Environment
 * **Language:** Python
 * **Environment:** Google Colab & Jupyter Notebooks
