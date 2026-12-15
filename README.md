@@ -23,3 +23,7 @@ Learning log, runnable notebooks, and concise study notes documenting my transit
 * [MolSSI: Python for Data Science in Chemistry](https://education.molssi.org/python-data-science-chemistry/intro.html)
 * [TeachOpenCADD (Volkamer Lab)](https://github.com/volkamerlab/teachopencadd)
 * [DeepChem Tutorials](https://github.com/deepchem/deepchem)
+
+## Contents
+
+* [`01-python-pandas-basics/notes.md`](01-python-pandas-basics/notes.md) — Working with Pandas DataFrames (MolSSI Session 1): loading CSVs, `.head()`/`.info()`/`.describe()`/`.shape`, `.iloc`/`.loc` indexing, boolean masks & `.query()`, sorting, broadcasting, `.applymap()`/`.apply()`, and `axis` / Series vs. DataFrame.
