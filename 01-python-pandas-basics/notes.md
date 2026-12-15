@@ -18,3 +18,29 @@
 * Import Pandas using its standard alias:
   ```python
   import pandas as pd
+  
+* **Dataset:** Delaney aqueous solubility dataset (ESOL predicted and measured log solubility in mol/L plus molecular descriptors) stored in CSV (comma-separated values) format.
+* Load a CSV file into a DataFrame (`df`):
+  ```python
+  df = pd.read_csv("data/delaney-processed.csv")
+
+df.iloc[35]       # Gets row at index 35
+df.iloc[35, :3]   # Gets row 35 and the first 3 columns (columns 0, 1, 2)
+
+df.index
+df.columns
+
+df.rename(columns={"old_name": "new_name"}, inplace=True)
+
+df.loc[35]
+df.loc[35, "smiles"]
+
+df["Compound ID"]
+df[["Compound ID", "smiles"]]
+
+df[df["Polar Surface Area"] > 17]
+
+df.query("`Polar Surface Area` > 17")
+
+
+
