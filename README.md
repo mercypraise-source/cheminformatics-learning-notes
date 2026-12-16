@@ -29,3 +29,4 @@ Learning log, runnable notebooks, and concise study notes documenting my transit
 ## Contents
 
 * [`01-python-pandas-basics/notes.md`](01-python-pandas-basics/notes.md) — Working with Pandas DataFrames (MolSSI Session 1): loading CSVs, `.head()`/`.info()`/`.describe()`/`.shape`, `.iloc`/`.loc` indexing, boolean masks & `.query()`, sorting, broadcasting, `.applymap()`/`.apply()`, and `axis` / Series vs. DataFrame.
+* [`02-numpy-arrays/notes.md`](02-numpy-arrays/notes.md) — Working with NumPy Arrays (MolSSI Session 2): DataFrames vs. arrays, `.to_numpy()`, `dtype` behavior, `.reshape()` with `-1`, slicing multi-dimensional arrays, and reshaping 1D Series.
